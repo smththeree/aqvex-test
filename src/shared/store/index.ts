@@ -1,0 +1,1 @@
+export { useGoodsStore } from "./useGoods";
